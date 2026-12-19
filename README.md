@@ -101,8 +101,5 @@ Other projects: **[QuickDesk](https://github.com/janithe36/QuickDesk)** (Flask h
   </a>
   <a href="https://janithe36-portfoliomahinder.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit-70a5fd?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://tech-aakriti-2027.vercel.app">
-    <img src="https://img.shields.io/badge/Tech_Board-AIT_Pune-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="AIT Tech Board" />
-  </a>
+  
 </p>
