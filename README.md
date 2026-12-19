@@ -5,7 +5,7 @@
   <a href="https://github.com/janithe36">
     <img src="https://komarev.com/ghpvc/?username=janithe36&label=Profile%20Views&color=70a5fd&style=flat-square" alt="Profile Views" />
   </a>
-  <a href="https://portfolio-liard-two-62.vercel.app">
+  <a href="https://janithe36-portfoliomahinder.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Live-00C7B7?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
  
 </p>
@@ -19,7 +19,7 @@
 - Strengthening fundamentals in **DSA, C++/Java, OOP, and DBMS**
 - Working on **[Urja-Link](https://github.com/janithe36/Urja_link)** (rooftop solar intelligence)
 - Open to collaborating on practical web, AI/CV, and open-source projects
-- Portfolio: **[portfolio-liard-two-62.vercel.app](https://portfolio-liard-two-62.vercel.app)**
+- Portfolio: **[janithe36-portfoliomahinder.vercel.app](https://janithe36-portfoliomahinder.vercel.app)**
 
 ---
 
@@ -31,7 +31,7 @@
 | **[jani.pxl (PixelClean)](https://github.com/janithe36/jani.pxl)** | AI photo enhancer & verified EXIF/GPS/IPTC metadata cleaner with CIELAB OpenCV engine, optional Gemini AI, inpainting, and Docker/GHCR CI | Python, FastAPI, OpenCV, Pillow, React, Vite, Docker | [Code](https://github.com/janithe36/jani.pxl) |
 | **[Urja_link](https://github.com/janithe36/Urja_link)** | Next.js v2 frontend for rooftop solar potential exploration, PM Surya Ghar estimation, maps, and bilingual (`en`/`hi`) UI | Next.js 16, React 19, TypeScript, Tailwind CSS, Leaflet, Recharts | [Code](https://github.com/janithe36/Urja_link) |
 | **[Urja-Link](https://github.com/janithe36/Urja-Link)** | SolarNet+ rooftop orientation & superstructure segmentation prototype with Django REST API (`GET /api/analyze-ait-campus/`) | Python, PyTorch, Django REST, React, Leaflet | [Code](https://github.com/janithe36/Urja-Link) |
-| **[3D Portfolio](https://github.com/janithe36/portfolio)** | Interactive 3D personal portfolio with Three.js / React Three Fiber canvases and EmailJS contact form | React 19, Vite, Three.js, Tailwind CSS, Framer Motion | [Live](https://portfolio-liard-two-62.vercel.app) · [Code](https://github.com/janithe36/portfolio) |
+| **[3D Portfolio](https://github.com/janithe36/portfolio)** | Interactive 3D personal portfolio with Three.js / React Three Fiber canvases and EmailJS contact form | React 19, Vite, Three.js, Tailwind CSS, Framer Motion | [Live](https://janithe36-portfoliomahinder.vercel.app) · [Code](https://github.com/janithe36/portfolio) |
 | **[Pace2k26](https://github.com/janithe36/Pace2k26)** | College sports festival web platform with team directories, gallery, rulebooks, and GitHub Pages CI | React 18, Vite, Tailwind CSS, GSAP, Framer Motion | [Code](https://github.com/janithe36/Pace2k26) |
 
 Other projects: **[QuickDesk](https://github.com/janithe36/QuickDesk)** (Flask helpdesk ticketing) · **[Audio & Text Processing](https://github.com/janithe36/Audio-and-text-processing-)** (Tkinter speech & translator suite) · **[OnlineBanking](https://github.com/janithe36/OnlineBanking)** (Java Servlets/JSP coursework)
@@ -99,7 +99,7 @@ Other projects: **[QuickDesk](https://github.com/janithe36/QuickDesk)** (Flask h
   <a href="https://github.com/janithe36">
     <img src="https://img.shields.io/badge/GitHub-janithe36-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://portfolio-liard-two-62.vercel.app">
+  <a href="https://janithe36-portfoliomahinder.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit-70a5fd?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://tech-aakriti-2027.vercel.app">
