@@ -17,7 +17,7 @@
 - Student at **Army Institute of Technology (AIT), Pune**
 - Building full-stack web applications, interactive 3D experiences, and applied computer vision tools
 - Strengthening fundamentals in **DSA, C++/Java, OOP, and DBMS**
-- Working on **[Urja-Link](https://github.com/janithe36/Urja_link)** (rooftop solar intelligence), **[jani.pxl](https://github.com/janithe36/jani.pxl)** (photo enhancer & metadata cleaner), and **[AIT Tech Board 2027](https://github.com/janithe36/Tech-Board-2027)**
+- Working on **[Urja-Link](https://github.com/janithe36/Urja_link)** (rooftop solar intelligence)**
 - Open to collaborating on practical web, AI/CV, and open-source projects
 - Portfolio: **[portfolio-liard-two-62.vercel.app](https://portfolio-liard-two-62.vercel.app)**
 
