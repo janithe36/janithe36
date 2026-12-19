@@ -7,7 +7,7 @@
   </a>
   <a href="https://janithe36-portfoliomahinder.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Live-00C7B7?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
- 
+  </a>
 </p>
 
 ---
