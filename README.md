@@ -1,18 +1,54 @@
-# 💫 About Me:
-🔭 Working on DSA and backend fundamentals  <br>🌱 Learning C++/Java, OOPs, and DBMS  <br>👯 Open to collaborate on beginner-friendly projects  <br>💬 Ask me about coding and problem-solving  <br>⚡ Consistency > talent
+# Mahinder (Jani)
 
+**Full-Stack Web Developer · Applied AI & Computer Vision Learner · UI/UX Designer**  
+Student at Army Institute of Technology (AIT), Pune
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Affinity Designer](https://img.shields.io/badge/affinity%20desginer-%231B72BE.svg?style=for-the-badge&logo=affinity-designer&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=janithe36&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=janithe36&theme=nightowl&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=janithe36&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I build interactive web platforms, applied computer vision tools, and clean user interfaces—turning coursework, campus leadership projects, and hackathon prototypes into maintainable software.
 
+---
 
-### ✍️ Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Featured Projects
 
+| Project | Description | Tech Stack | Links |
+| --- | --- | --- | --- |
+| **[Tech-Board-2027](https://github.com/janithe36/Tech-Board-2027)** | Official web platform for the AIT Technical Board featuring Solutions 2K27 & Tech Aakriti portals, interactive 3D visuals, and 21-event rulebooks. | HTML5, CSS3, ES6+, Vite, Three.js, GSAP, Lenis | [Live Site](https://tech-aakriti-2027.vercel.app) · [Repo](https://github.com/janithe36/Tech-Board-2027) |
+| **[jani.pxl (PixelClean)](https://github.com/janithe36/jani.pxl)** | Photo enhancer and verified EXIF/GPS/IPTC metadata cleaner with CIELAB OpenCV processing, optional Gemini AI enhancement, inpainting repair, and Docker/GHCR CI. | Python, FastAPI, OpenCV, Pillow, React, Vite, Docker | [Repo](https://github.com/janithe36/jani.pxl) |
+| **[Urja_link](https://github.com/janithe36/Urja_link)** | Next.js v2 frontend for Urja-Link India—exploring rooftop solar potential, PM Surya Ghar subsidies, interactive maps, and bilingual (`en`/`hi`) UI. | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Leaflet, Recharts | [Repo](https://github.com/janithe36/Urja_link) |
+| **[Urja-Link](https://github.com/janithe36/Urja-Link)** | SolarNet+ rooftop orientation and superstructure segmentation prototype with a Django REST API (`GET /api/analyze-ait-campus/`) and React UI. | Python, PyTorch, Django REST Framework, React, Leaflet | [Repo](https://github.com/janithe36/Urja-Link) |
+| **[3D Portfolio](https://github.com/janithe36/portfolio)** | Personal 3D developer portfolio with interactive Three.js canvases, timeline experience, and EmailJS contact form. | React 19, Vite, Three.js, React Three Fiber, Tailwind CSS, Framer Motion | [Live Site](https://portfolio-liard-two-62.vercel.app) · [Repo](https://github.com/janithe36/portfolio) |
+| **[Pace2k26](https://github.com/janithe36/Pace2k26)** | Sports festival frontend featuring event pages, team directories, gallery, and registration UI with GitHub Pages CI. | React 18, Vite 6, Tailwind CSS 4, GSAP, Framer Motion, Swiper | [Repo](https://github.com/janithe36/Pace2k26) |
 
+### Additional Projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **[QuickDesk](https://github.com/janithe36/QuickDesk)** — Flask & SQLAlchemy helpdesk ticketing app with role-based access (`End User` / `Agent`), search/filtering, and optional Flask-Mail notifications.
+- **[Audio and Text Processing](https://github.com/janithe36/Audio-and-text-processing-)** — Python Tkinter desktop tool combining speech-to-text, text-to-speech, and language translation.
+- **[OnlineBanking](https://github.com/janithe36/OnlineBanking)** — Java Servlet, JSP, and JDBC coursework banking application.
+
+---
+
+## Technical Skills
+
+*(Grounded in public repository code and project work)*
+
+- **Languages:** Python, JavaScript, TypeScript, Java, HTML5, CSS3, SQL
+- **Frontend & Interactive Web:** React, Next.js, Vite, Tailwind CSS, Three.js / React Three Fiber, GSAP, Framer Motion, Lenis, Leaflet
+- **Backend & APIs:** FastAPI, Flask, Django REST Framework, Java Servlets/JSP, SQLAlchemy, Gunicorn
+- **AI, Computer Vision & Data:** OpenCV, Pillow, NumPy, Pandas, PyTorch (SolarNet+ pipeline), Google GenAI SDK (`google-genai`)
+- **Tooling & Deployment:** Git, GitHub Actions, Docker, GHCR, Vercel, GitHub Pages, Pytest, ESLint
+- **Design:** Figma, Adobe Photoshop, Adobe Illustrator, Adobe Lightroom, Blender, Affinity Designer
+
+---
+
+## Currently Focusing On
+
+- Building reliable full-stack web applications with clean testing and CI/CD pipelines.
+- Deepening fundamentals in Data Structures & Algorithms, OOP, and DBMS.
+- Applying computer vision and geospatial workflows to practical sustainability and imaging problems.
+
+---
+
+## Connect
+
+- **GitHub:** [github.com/janithe36](https://github.com/janithe36)
+- **Portfolio:** [portfolio-liard-two-62.vercel.app](https://portfolio-liard-two-62.vercel.app)
+- **AIT Technical Board:** [tech-aakriti-2027.vercel.app](https://tech-aakriti-2027.vercel.app)
