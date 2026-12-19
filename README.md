@@ -86,7 +86,7 @@ Other projects: **[QuickDesk](https://github.com/janithe36/QuickDesk)** (Flask h
 ### GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=janithe36&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=janithe36&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=janithe36&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
