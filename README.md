@@ -7,10 +7,7 @@
   </a>
   <a href="https://portfolio-liard-two-62.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Live-00C7B7?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://tech-aakriti-2027.vercel.app">
-    <img src="https://img.shields.io/badge/AIT%20Tech%20Board-Live-70a5fd?style=flat-square&logo=vercel&logoColor=white" alt="AIT Tech Board" />
-  </a>
+ 
 </p>
 
 ---
