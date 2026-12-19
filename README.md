@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mahinder (Jani)</h1>
+<h1 align="center">Hi, I'm Mahinder </h1>
 <h3 align="center">Full-Stack Web Developer · Applied AI & Computer Vision Learner · UI/UX Designer</h3>
 
 <p align="center">
